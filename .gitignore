@@ -1,0 +1,12 @@
+# Local test database — don't commit real/demo booking data
+clinic.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
